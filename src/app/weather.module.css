@@ -74,6 +74,7 @@
   box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
   transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;
   animation: fadeIn 0.8s ease-out;
+  min-width: 0;
 }
 
 .glassCard:hover {
@@ -236,6 +237,7 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  min-width: 0;
 }
 
 .currentWeatherCard {
@@ -326,6 +328,7 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  min-width: 0;
 }
 
 .panelTitle {
@@ -848,4 +851,79 @@
   background: radial-gradient(circle, rgba(56, 189, 248, 0.08) 0%, rgba(30, 41, 59, 0.01) 50%, transparent 70%);
   border-radius: 50%;
   animation: pulseSun 12s ease-in-out infinite alternate;
+}
+
+/* Mobile Responsiveness Viewport Adjustments */
+@media (max-width: 480px) {
+  .container {
+    padding: 1.25rem 0.75rem;
+  }
+  
+  .glassCard {
+    padding: 1rem;
+    border-radius: 18px;
+  }
+  
+  .searchSection {
+    gap: 0.5rem;
+  }
+  
+  .searchBar {
+    padding: 0.85rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .searchIconBtn {
+    right: 1rem;
+  }
+  
+  .geoButton {
+    padding: 0 0.85rem;
+    border-radius: 12px;
+  }
+  
+  .cityName {
+    font-size: 1.5rem;
+  }
+  
+  .temperature {
+    font-size: 3.5rem;
+  }
+  
+  .weatherIconWrapper {
+    font-size: 3.2rem;
+  }
+  
+  .metricsGrid {
+    gap: 0.75rem;
+  }
+  
+  .metricValue {
+    font-size: 1.15rem;
+  }
+  
+  .dailyItem {
+    padding: 0.85rem 0.75rem;
+    border-radius: 14px;
+  }
+  
+  .dailyDay {
+    min-width: 75px;
+    font-size: 0.85rem;
+  }
+  
+  .dailyIconWeather {
+    gap: 0.5rem;
+  }
+  
+  .dailyPop {
+    font-size: 0.75rem;
+    min-width: 40px;
+  }
+  
+  .dailyTemps {
+    min-width: 65px;
+    font-size: 0.85rem;
+    gap: 0.5rem;
+  }
 }
